@@ -1,0 +1,15 @@
+{
+  "name": "hd-status",
+  "version": "1.0.0",
+  "description": "HD WhatsApp Status Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "pm2 start bot.js --name hd-status --max-memory-restart 500M && pm2 save && pm2 logs hd-status",
+    "stop": "pm2 stop hd-status && pm2 save",
+    "restart": "pm2 restart hd-status && pm2 logs hd-status",
+    "logs": "pm2 logs hd-status"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
